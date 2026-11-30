@@ -1,6 +1,6 @@
 # ShiftBell — Privacy Policy
 
-_Last updated: November 23, 2026_
+_Last updated: November 30, 2026_
 
 ShiftBell ("the App", "we") is made by BORABADA. ShiftBell works without accounts and keeps your data on your device, with two optional exceptions you control: an iCloud backup to your own iCloud, and roster photos you choose to have read (below). This policy explains what the App does and does not collect.
 
@@ -18,7 +18,7 @@ If you enable the morning briefing, the App uses your approximate location to fe
 Weather data is provided by Apple Weather. The meteorological sources behind it are listed on Apple's attribution page: [Apple Weather data sources](https://weatherkit.apple.com/legal-attribution.html).
 
 ## Purchases and subscriptions
-ShiftBell Pro is optional. Payments are processed by Apple. We use RevenueCat to validate and manage your subscription entitlement. RevenueCat receives a randomly generated app-user identifier and your App Store purchase/receipt information; it does not receive your name or contact details. It also receives three facts about how far setup got, attached to that same random identifier: whether a shift has been entered, whether alarms are allowed, and whether an alarm has rung. They contain no schedule, no times and no personal data; they tell us where new users give up. See Apple's and RevenueCat's privacy policies for how they handle this data.
+ShiftBell Pro is optional. Payments are processed by Apple. We use RevenueCat to validate and manage your subscription entitlement. RevenueCat receives a randomly generated app-user identifier and your App Store purchase/receipt information; it does not receive your name or contact details. It also receives three facts about how far setup got, attached to that same random identifier: whether a shift has been entered, whether alarms are allowed, and whether an alarm has rung. From an App Store install it also receives six step markers, attached to the same identifier: that the App was opened for the first time, that a first working day was entered, that the free-trial card was shown on Today (and which one), that the Pro screen was opened (and from where in the App, including when it opened by itself after the first schedule or on the first open of a day), that the Pro screen's purchase button was tapped, and that a purchase or free trial was started. They contain no schedule, no times, no device identifiers and no personal data; we use them only to see where new users stop, never to contact, advertise to or profile anyone. See Apple's and RevenueCat's privacy policies for how they handle this data.
 
 ## Camera (optional)
 If you choose the Selfie wake method, the App opens the camera so you can take a wake photo as proof you were up. Photos stay on your device, are encrypted at rest, and are removed automatically after 30 days. You can look at them and delete them at any time in Settings ▸ Wake confirmation ▸ Stored wake photos, or turn saving off entirely with the "Keep wake photos" switch. Nothing is uploaded, and they are excluded from backups. The Place method compares the photo against the reference you registered and discards it without storing it. Photographing a work roster is different: see "Roster photos" below.
